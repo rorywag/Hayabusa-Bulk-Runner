@@ -204,7 +204,7 @@ if (-not $PSBoundParameters.ContainsKey('InformationAction')) {
     $InformationPreference = 'Continue'
 }
 
-$ToolVersion = '0.12.0'
+$ToolVersion = '0.13.0'
 
 $libDir = Join-Path -Path $PSScriptRoot -ChildPath 'lib'
 foreach ($lib in @('Paths', 'Console', 'Elevation', 'ToolPath', 'Config', 'Manifest', 'RunMeta', 'Archive', 'Discovery', 'ImageFormat', 'DiskImage', 'Resolve', 'Hayabusa', 'Results', 'Batch', 'Rollup', 'CombinedTimeline', 'Dashboard', 'SparseFile', 'HostIdentity', 'IdentityDashboard')) {

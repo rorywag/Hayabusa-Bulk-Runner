@@ -6,11 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.13.0] - 2026-12-06
+
 ### Changed
 
 - Run-meta's `SchemaVersion` is now 10. `Hayabusa` gains `Sha256`, the hash of `hayabusa.exe`, and a new `RECmd` record holds the path and hash of `RECmd.exe` when host identity is read, so a record shows exactly which binaries ran.
-- Tested against Hayabusa 4.4.0, which passed the compatibility self-test. A run with 4.4.0 no longer starts with the notice that the version wasn't tested, and a run with 4.3.1 now does. 4.4.0 only exits nonzero after a partial read when it's scanning images with its new `--vhdx` or `--e01` options, which the tool doesn't use, so a folder with one log Hayabusa can't read still ends Completed, as it did with 4.3.1.
-- Tested against Hayabusa 4.5.1, which passed the compatibility self-test. A run with 4.5.1 no longer starts with the notice that the version wasn't tested, and a run with 4.4.0 now does. 4.5.1 writes binary GUIDs in event fields with braces and raises the severity of some 4719 alerts from low to high, so detection counts can differ from an earlier run on the same evidence. Nothing the tool reads from the timeline has changed form, so the dashboard and the combined timeline work as before.
+- Tested against Hayabusa 4.5.1, which passed the compatibility self-test. A run with 4.5.1 no longer starts with the notice that the version wasn't tested, and a run with 4.3.1 now does. 4.5.1 writes binary GUIDs in event fields with braces and raises the severity of some 4719 alerts from low to high, so detection counts can differ from an earlier run on the same evidence. Nothing the tool reads from the timeline has changed form, so the dashboard and the combined timeline work as before. Since 4.4.0, Hayabusa only exits nonzero after a partial read when it's scanning images with its `--vhdx` or `--e01` options, which the tool doesn't use, so a folder with one log Hayabusa can't read still ends Completed, as it did with 4.3.1.
 
 ### Security
 
@@ -165,7 +166,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - ZIP handling hardened against path traversal, zip bombs and Windows long paths.
 - Tested in CI on Windows PowerShell 5.1, PowerShell 7 on Windows, and PowerShell 7 on Linux.
 
-[Unreleased]: https://github.com/rorywag/Hayabusa-Bulk-Runner/compare/v0.12.0...HEAD
+[Unreleased]: https://github.com/rorywag/Hayabusa-Bulk-Runner/compare/v0.13.0...HEAD
+[0.13.0]: https://github.com/rorywag/Hayabusa-Bulk-Runner/compare/v0.12.0...v0.13.0
 [0.12.0]: https://github.com/rorywag/Hayabusa-Bulk-Runner/compare/v0.11.0...v0.12.0
 [0.11.0]: https://github.com/rorywag/Hayabusa-Bulk-Runner/compare/v0.10.1...v0.11.0
 [0.10.1]: https://github.com/rorywag/Hayabusa-Bulk-Runner/compare/v0.10.0...v0.10.1
